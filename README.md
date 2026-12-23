@@ -8,7 +8,7 @@
 
 ## Why it works
 
-The alarm speaks in its own apologetic voice, turning the snooze-button slap it expects every morning into a tiny trauma it finally confesses. The precise 6:59 — one minute before duty — makes the flinch feel lived-in rather than generic. It is blame, fear, and tenderness in a single breath.
+The alarm speaks in its own apologetic voice, turning the snooze-button slap it expects every morning into a tiny trauma it finally confesses. The precise 6:59 — one minute before duty — makes the flinch feel lived-in rather than generic. It is blame, fear, and tenderness in a single breath. The guilt lands because the clock sounds less like a machine that failed and more like a small, loyal creature apologizing for being afraid of the person it serves.
 
 ## How to run
 
