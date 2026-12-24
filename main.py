@@ -1,4 +1,4 @@
-"""Alarm clock's own-voice excuse for not waking you.
+"""Alarm clock's existential excuse: the sun beat it to the morning.
 
 Writes the one-line entry to /output/entry.txt by default,
 or to a path given as argv[1].
@@ -7,7 +7,7 @@ or to a path given as argv[1].
 import os
 import sys
 
-ENTRY = "I'm sorry. You raised your hand at 6:59, and I flinched."
+ENTRY = "The sun came up before I rang. Until this morning, I thought that was my job."
 
 
 def main() -> None:
