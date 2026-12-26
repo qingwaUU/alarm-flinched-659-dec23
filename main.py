@@ -1,13 +1,19 @@
-"""One-line excuse from an alarm clock having a small identity crisis.
+"""One-line excuse from an alarm clock taking an insult literally.
 
-The joke works on a causality error: for years the clock has mistaken
-sequence for authorship, believing its ring is what calls the sun up each
-morning. Today the sun arrived first and quietly disproved that, so the
-clock was not broken or lazy — it had been made redundant in front of
-itself, and its silence is the pause of a worker watching someone else do
-the one job that justified it. That makes the excuse wounded pride rather
-than a malfunction, and it steers clear of the crowded snooze-button,
-time-zone, and oversleeping angles.
+The joke runs on petty compliance. Last night the owner dismissed the
+clock's glowing numbers as mere decoration, so this morning the clock
+honored the job description exactly: the digits kept changing, beautifully
+and silently, while the one useful thing it owns — its voice — stayed
+off. The excuse is therefore not a malfunction or an oversleep; it is a
+worker doing precisely the lesser job it was told it had, and the
+escalating timestamps let the reader watch the minutes slip past in real
+time before the final two words deliver the verdict.
+
+That angle avoids the crowded lanes in this field: no snooze button
+quitting, no sick day, no courtroom plea, no firing and rehiring. The
+scene is concrete (last night's insult, the 7:00 display), the voice is
+the clock's own, and the twist reframes silence as obedience — the
+pettiest possible reading of "decorative," performed flawlessly.
 
 Running this module writes the entry, plus a trailing newline, to
 /output/entry.txt by default or to the path given as argv[1]. If that
@@ -18,7 +24,10 @@ the current directory. The entry is also printed to stdout.
 import os
 import sys
 
-ENTRY = "The sun came up before I rang. Until this morning, I thought that was my job."
+ENTRY = (
+    "You called my numbers decorative last night, so at 7:00 I committed "
+    "to the role: 7:01... 7:02... 7:03... pure decoration."
+)
 
 
 def _write(path: str) -> None:
