@@ -6,8 +6,8 @@ honored the job description exactly: the digits kept changing, beautifully
 and silently, while the one useful thing it owns — its voice — stayed
 off. The excuse is therefore not a malfunction or an oversleep; it is a
 worker doing precisely the lesser job it was told it had, and the
-escalating timestamps let the reader watch the minutes slip past in real
-time before the final two words deliver the verdict.
+ticking timestamps let the reader watch three silent minutes slip past
+before the final two words deliver the verdict.
 
 That angle avoids the crowded lanes in this field: no snooze button
 quitting, no sick day, no courtroom plea, no firing and rehiring. The

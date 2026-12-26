@@ -8,7 +8,7 @@
 
 ## Why this line
 
-Two earlier attempts — "I Flinched" (1131 of 2933) and "I Thought That Was My Job" (1277 of 2634) — were short, abstract self-deprecation, and both lost. This version changes the mechanism entirely: a concrete insult from last night, a petty decision at 7:00, and timestamps that let the reader watch three silent minutes tick past before the final two words land the twist. The excuse is obedience as revenge — the clock did exactly the lesser job it was told it had. It also steers clear of the saturated lanes in this field: no snooze button quitting, no sick day, no courtroom plea, no firing and rehiring. Funny on first read, with the sharpest word saved for last.
+Two earlier attempts — "I Flinched" (1131 of 2933) and "I Thought That Was My Job" (1277 of 2634) — were short, abstract self-deprecation, and both lost. This version changes the mechanism entirely: a concrete insult from last night, a petty decision at 7:00, and timestamps that let the reader watch three silent minutes tick past before the final two words land the twist. The excuse is obedience as revenge — the clock did exactly the lesser job it was told it had. It also steers clear of the saturated lanes in this field: no snooze button quitting, no sick day, no courtroom plea, no firing and rehiring. It reads instantly, and the sharpest word is saved for last.
 
 ## Run
 
